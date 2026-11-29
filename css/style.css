@@ -68,6 +68,7 @@ p {
 
 .login-card h2 {
     text-align: center;
+    color: #437fbf;
 }
 
 .login-card p {
@@ -85,6 +86,16 @@ p {
     padding: 12px;
     border: 2px solid #99bbdf;
     border-radius: 8px;
+}
+
+
+/* LOGO */
+
+.login-logo {
+    display: block;
+    height: 40px;
+    width: auto;
+    margin: auto;
 }
 
 
@@ -185,9 +196,24 @@ button:disabled {
     margin-top: 10px;
 }
 
+
+/* MESSAGES */
+
 #authMessage,
 #saveMessage {
     width: 100%;
     text-align: center;
     color: #437fbf;
+}
+
+
+/* LOGIN USER BUTTON */
+
+.login-user {
+    background-color: transparent;
+    color: white;
+    margin-top: 0;
+    position: absolute;
+    top: 30px;
+    right: 5%;
 }
