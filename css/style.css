@@ -110,19 +110,23 @@ p {
 
 }
 .login-user{
-    font-size: 30px;
+    display: flex;    
     background-color: transparent;
     color: white;
-    padding-bottom: 0.5%;
-    margin-top: 0px;
+    font-size: 24px;
     position: absolute;
-    top: 30px;
-    right:5%;
+    margin: 0;
+    padding: 0;                
+    right: 0;
+    top:0%;
 }
-.home-picture{
-    height: 500px;
-}
+.login-user:hover {
+    box-sizing: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 4px;
 
+}
 /* BUTTONS */
 
 button,
@@ -167,6 +171,8 @@ button:disabled {
 
 .site-header nav {
     display: flex;
+    align-items: center;
+    position: relative;
     justify-content: center;
     flex-wrap: wrap;
     gap: 20px;
