@@ -184,6 +184,19 @@
     border-left: 2px solid #1d2b3a;
     border-right: 2px solid #1d2b3a;
   }
+  .medicine-card {
+    border-bottom: 1px solid #888;
+    padding: 10px 0;
+  }
+  .medicine-card h3 { margin: 0 0 4px; font-size: 1.15rem; }
+  .medicine-card p { margin: 2px 0; }
+  .medicine-card a { color: var(--border-dark); margin-right: 12px; }
+  .medicine-card button {
+    background: var(--btn-gray);
+    border: 2px solid #1d2b3a;
+    cursor: pointer;
+    font-family: inherit;
+  }
 
   @media (max-width: 640px) {
     nav { gap: 22px; font-size: 1rem; }
@@ -196,7 +209,7 @@
   <div class="window">
 
     <header class="title-bar">
-      <h1>Search Page</h1>
+      <h1>Saved Medicines</h1>
       <div class="win-buttons">
         <button class="min" aria-label="Minimize"></button>
         <button class="max" aria-label="Maximize"></button>
@@ -205,9 +218,9 @@
     </header>
 
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Search</a>
-      <a href="#" aria-current="page">Saved Medicines</a>
+      <a href="home.html">Home</a>
+      <a href="search.html">Search Medicines</a>
+      <a href="saved.html" aria-current="page">Saved Medicines</a>
     </nav>
 
     <main class="panel">
@@ -220,33 +233,12 @@
       </label>
 
       <div class="lists">
+        
         <section class="list saved">
           <h2>Saved Medications</h2>
           <hr>
-          <ul>
-            <li>
-              <span class="name">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" aria-hidden="true">
-                  <rect x="2" y="2" width="20" height="20" rx="3" stroke-width="1.5"/>
-                  <path d="M5 12l5 6L22 3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                Medication
-              </span>
-              <span class="status">Safe</span>
-            </li>
-            <li>
-              <span class="name">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" aria-hidden="true">
-                  <rect x="2" y="2" width="20" height="20" rx="3" stroke-width="1.5"/>
-                  <path d="M5 12l5 6L22 3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                Other medication
-              </span>
-              <span class="status">Unsafe</span>
-            </li>
-          </ul>
+          <div id="savedMedicines"></div>
         </section>
-
         <section class="list favorites">
           <h2>Favorite Medications</h2>
           <hr>
@@ -285,5 +277,10 @@
     </div>
 
   </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/supabase.js"></script>
+  <script src="../js/auth-guard.js"></script>
+  <script src="../js/saved.js"></script>
 </body>
 </html>
