@@ -1,38 +1,37 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <link rel="shortcut icon" type="image/png" href="Medglu.png">
+    <link rel="shortcut icon" type="x-icon" href="Medglu.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>MediGluten Home</title>
-
     <link rel="stylesheet" href="../css/style.css">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
-</head>
+    
+
+
 
 <body>
 
     <header class="site-header">
-
         <img src="logo.png" alt="MediGluten logo" class="login-logo">
-
         <h1>MediGluten</h1>
-
+        
         <nav>
             <a href="home.html">Home</a>
             <a href="search.html">Search Medicines</a>
             <a href="saved.html">Saved Medicines</a>
         </nav>
-
     </header>
-
+        <a href="login.html">
+            <button type="button" class="login-user">
+                <i class="fa-regular fa-circle-user"></i>
+                <h2>Login / Register</h2>
+            </button>
+        </a>
     <main class="page-container">
-
-        <h2>Welcome to MediGluten!</h2>
+        <h3>Welcome to MediGluten!</h2>
 
         <p>
             Search medications and review available ingredient
@@ -44,6 +43,7 @@
         <a class="main-button" href="search.html">
             Search Medications
         </a>
+        <img src="med.jpg" alt="Med picture" class="home-picture">
 
     </main>
 
@@ -51,6 +51,35 @@
     <script src="../js/supabase.js"></script>
     <script src="../js/auth-guard.js"></script>
     <script src="../js/home.js"></script>
+    <section class="instructions">
+    <h4>How to Use MediGluten</h4>
+
+    <p>Follow these simple steps to check medication ingredients and potential gluten concerns.</p>
+
+    <div class="instruction-list">
+
+        <div class="instruction-item">
+            <h3>1. Create an Account</h3>
+            <p><a href="login.html">Log in</a> to MediGluten.</p>
+        </div>
+
+        <div class="instruction-item">
+            <h3>2. Search Medicines</h3>
+            <p>Go to <a href="search.html">Search Medicines</a> page and enter the medication name.</p>
+        </div>
+
+        <div class="instruction-item">
+            <h3>3. Review Ingredients</h3>
+            <p>Check the medication's ingredients, strength, dosage form, and available gluten status.</p>
+        </div>
+
+        <div class="instruction-item">
+            <h3>4. Save Medicines</h3>
+            <p>Save medications to your account so you can easily review them later.</p>
+        </div>
+
+    </div>
+    </section>
 
 </body>
 </html>
