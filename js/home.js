@@ -16,5 +16,16 @@ async function showUser() {
     }
 
 }
+const logoutBtn = document.getElementById("Logout");
+    if (logoutBtn) {
+        logoutBtn.addEventListener("click", async function () {
+        const { error } = await window.db.auth.signOut();
 
+        if (error) {
+            alert("Logout failed: " + error.message);
+        } else {
+            window.location.replace("login.html");
+        }
+    });
+}
 showUser();
