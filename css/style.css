@@ -1,4 +1,3 @@
-
 /* GENERAL WEBSITE DESIGN */
 
 * {
@@ -10,9 +9,21 @@ body {
     font-family: Arial, sans-serif;
     background-color: #c7e2ff;
     color: #437fbf;
+
+    height
 }
 
-h1, h2, h3 {
+h1{
+    padding-top: 5px;
+    font-size: medium;
+}
+h2{
+    color: white;
+    font-size: 13px;
+    margin-top: 2px;
+    
+}
+h1, h3 {
     color: #437fbf;
 }
 
@@ -33,6 +44,9 @@ p {
     color: white;
     text-align: center;
     padding: 25px;
+    font-size: 20px ;
+    padding-left: 2%;
+  
 }
 
 .login-header h1 {
@@ -68,7 +82,6 @@ p {
 
 .login-card h2 {
     text-align: center;
-    color: #437fbf;
 }
 
 .login-card p {
@@ -88,16 +101,41 @@ p {
     border-radius: 8px;
 }
 
-
-/* LOGO */
-
-.login-logo {
+.login-logo{
     display: block;
     height: 40px;
-    width: auto;
-    margin: auto;
-}
+    margin: auto
 
+}
+.login-user{
+    display: flex;    
+    background-color: transparent;
+    color: white;
+    font-size: 24px;
+    position: absolute;
+    margin: 0;
+    padding: 0;                
+    right: 0;
+    top:0%;
+}
+.login-user:hover {
+    box-sizing: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 4px;
+
+}
+.home-picture{
+    height: 500px;
+}
+.instructions{
+    background-color: white;
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 3px solid #99bbdf;
+}
 
 /* BUTTONS */
 
@@ -117,7 +155,7 @@ button,
 
 button:hover,
 .main-button:hover {
-    background-color: #99bbdf;
+    background-color:  #99bbdf;
     color: #437fbf;
 }
 
@@ -143,6 +181,8 @@ button:disabled {
 
 .site-header nav {
     display: flex;
+    align-items: center;
+    position: relative;
     justify-content: center;
     flex-wrap: wrap;
     gap: 20px;
@@ -168,6 +208,7 @@ button:disabled {
     padding: 30px;
     border-radius: 15px;
     border: 3px solid #99bbdf;
+    
 }
 
 .page-container input {
@@ -196,9 +237,6 @@ button:disabled {
     margin-top: 10px;
 }
 
-
-/* MESSAGES */
-
 #authMessage,
 #saveMessage {
     width: 100%;
@@ -206,14 +244,3 @@ button:disabled {
     color: #437fbf;
 }
 
-
-/* LOGIN USER BUTTON */
-
-.login-user {
-    background-color: transparent;
-    color: white;
-    margin-top: 0;
-    position: absolute;
-    top: 30px;
-    right: 5%;
-}
